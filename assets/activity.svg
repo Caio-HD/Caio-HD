@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-label="11,453 contributions in the last year">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-label="12,130 contributions in the last year">
   <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5EEAD4"/><stop offset="1" stop-color="#0F766E"/></linearGradient></defs>
   <style>text{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif}.t{fill:#e6edf3;font-size:30px;font-weight:700}.s{fill:#8b949e;font-size:14px}.v{fill:#c9d1d9;font-size:12px;text-anchor:middle}.m{fill:#8b949e;font-size:13px;text-anchor:middle}</style>
   <rect width="840" height="300" rx="14" fill="#0d1117" stroke="#30363d"/>
-  <text x="40" y="50" class="t">11,453</text>
+  <text x="40" y="50" class="t">12,130</text>
   <text x="40" y="74" class="s">contributions in the last 12 months · most in private repositories</text>
   <line x1="40" y1="250" x2="820" y2="250" stroke="#30363d"/>
   <rect x="54.3" y="247.0" width="36.4" height="3.0" rx="5" fill="url(#g)"><animate attributeName="height" from="0" to="3.0" dur="0.8s" fill="freeze"/><animate attributeName="y" from="250" to="247.0" dur="0.8s" fill="freeze"/></rect>
@@ -20,25 +20,25 @@
   <rect x="314.3" y="247.0" width="36.4" height="3.0" rx="5" fill="url(#g)"><animate attributeName="height" from="0" to="3.0" dur="0.8s" fill="freeze"/><animate attributeName="y" from="250" to="247.0" dur="0.8s" fill="freeze"/></rect>
   <text x="332.5" y="239.0" class="v">43</text>
   <text x="332.5" y="272" class="m">May</text>
-  <rect x="379.3" y="201.3" width="36.4" height="48.7" rx="5" fill="url(#g)"><animate attributeName="height" from="0" to="48.7" dur="0.8s" fill="freeze"/><animate attributeName="y" from="250" to="201.3" dur="0.8s" fill="freeze"/></rect>
-  <text x="397.5" y="193.3" class="v">1,479</text>
+  <rect x="379.3" y="207.3" width="36.4" height="42.7" rx="5" fill="url(#g)"><animate attributeName="height" from="0" to="42.7" dur="0.8s" fill="freeze"/><animate attributeName="y" from="250" to="207.3" dur="0.8s" fill="freeze"/></rect>
+  <text x="397.5" y="199.3" class="v">1,479</text>
   <text x="397.5" y="272" class="m">Jun</text>
-  <rect x="444.3" y="221.6" width="36.4" height="28.4" rx="5" fill="url(#g)"><animate attributeName="height" from="0" to="28.4" dur="0.8s" fill="freeze"/><animate attributeName="y" from="250" to="221.6" dur="0.8s" fill="freeze"/></rect>
-  <text x="462.5" y="213.6" class="v">863</text>
+  <rect x="444.3" y="225.1" width="36.4" height="24.9" rx="5" fill="url(#g)"><animate attributeName="height" from="0" to="24.9" dur="0.8s" fill="freeze"/><animate attributeName="y" from="250" to="225.1" dur="0.8s" fill="freeze"/></rect>
+  <text x="462.5" y="217.1" class="v">863</text>
   <text x="462.5" y="272" class="m">Jul</text>
-  <rect x="509.3" y="233.0" width="36.4" height="17.0" rx="5" fill="url(#g)"><animate attributeName="height" from="0" to="17.0" dur="0.8s" fill="freeze"/><animate attributeName="y" from="250" to="233.0" dur="0.8s" fill="freeze"/></rect>
-  <text x="527.5" y="225.0" class="v">518</text>
+  <rect x="509.3" y="235.1" width="36.4" height="14.9" rx="5" fill="url(#g)"><animate attributeName="height" from="0" to="14.9" dur="0.8s" fill="freeze"/><animate attributeName="y" from="250" to="235.1" dur="0.8s" fill="freeze"/></rect>
+  <text x="527.5" y="227.1" class="v">518</text>
   <text x="527.5" y="272" class="m">Aug</text>
-  <rect x="574.3" y="226.6" width="36.4" height="23.4" rx="5" fill="url(#g)"><animate attributeName="height" from="0" to="23.4" dur="0.8s" fill="freeze"/><animate attributeName="y" from="250" to="226.6" dur="0.8s" fill="freeze"/></rect>
-  <text x="592.5" y="218.6" class="v">712</text>
+  <rect x="574.3" y="229.5" width="36.4" height="20.5" rx="5" fill="url(#g)"><animate attributeName="height" from="0" to="20.5" dur="0.8s" fill="freeze"/><animate attributeName="y" from="250" to="229.5" dur="0.8s" fill="freeze"/></rect>
+  <text x="592.5" y="221.5" class="v">712</text>
   <text x="592.5" y="272" class="m">Sep</text>
-  <rect x="639.3" y="202.8" width="36.4" height="47.2" rx="5" fill="url(#g)"><animate attributeName="height" from="0" to="47.2" dur="0.8s" fill="freeze"/><animate attributeName="y" from="250" to="202.8" dur="0.8s" fill="freeze"/></rect>
-  <text x="657.5" y="194.8" class="v">1,435</text>
+  <rect x="639.3" y="208.6" width="36.4" height="41.4" rx="5" fill="url(#g)"><animate attributeName="height" from="0" to="41.4" dur="0.8s" fill="freeze"/><animate attributeName="y" from="250" to="208.6" dur="0.8s" fill="freeze"/></rect>
+  <text x="657.5" y="200.6" class="v">1,435</text>
   <text x="657.5" y="272" class="m">Oct</text>
-  <rect x="704.3" y="200.6" width="36.4" height="49.4" rx="5" fill="url(#g)"><animate attributeName="height" from="0" to="49.4" dur="0.8s" fill="freeze"/><animate attributeName="y" from="250" to="200.6" dur="0.8s" fill="freeze"/></rect>
-  <text x="722.5" y="192.6" class="v">1,502</text>
+  <rect x="704.3" y="206.7" width="36.4" height="43.3" rx="5" fill="url(#g)"><animate attributeName="height" from="0" to="43.3" dur="0.8s" fill="freeze"/><animate attributeName="y" from="250" to="206.7" dur="0.8s" fill="freeze"/></rect>
+  <text x="722.5" y="198.7" class="v">1,502</text>
   <text x="722.5" y="272" class="m">Nov</text>
   <rect x="769.3" y="92.0" width="36.4" height="158.0" rx="5" fill="url(#g)"><animate attributeName="height" from="0" to="158.0" dur="0.8s" fill="freeze"/><animate attributeName="y" from="250" to="92.0" dur="0.8s" fill="freeze"/></rect>
-  <text x="787.5" y="84.0" class="v">4,801</text>
+  <text x="787.5" y="84.0" class="v">5,478</text>
   <text x="787.5" y="272" class="m">Dec</text>
 </svg>
